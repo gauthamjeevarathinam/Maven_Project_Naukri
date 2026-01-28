@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-23T15:44:30 IST" name="Default suite" finished-at="2026-01-23T15:45:26 IST" duration-ms="55453">
+    <groups>
+    </groups>
+    <test started-at="2026-01-23T15:44:30 IST" name="Default test" finished-at="2026-01-23T15:45:26 IST" duration-ms="55453">
+      <class name="com.runner.Runner_Naukri">
+        <test-method is-config="true" signature="reportStart()[pri:0, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:30 IST" name="reportStart" finished-at="2026-01-23T15:44:30 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportStart -->
+        <test-method is-config="true" signature="propertySetting()[pri:0, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:31 IST" name="propertySetting" finished-at="2026-01-23T15:44:35 IST" duration-ms="4327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- propertySetting -->
+        <test-method signature="naukriLogin()[pri:1, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:35 IST" name="naukriLogin" finished-at="2026-01-23T15:44:37 IST" duration-ms="2441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- naukriLogin -->
+        <test-method signature="profile()[pri:2, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:38 IST" name="profile" finished-at="2026-01-23T15:44:39 IST" duration-ms="1548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profile -->
+        <test-method signature="resumeHead()[pri:3, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:39 IST" name="resumeHead" finished-at="2026-01-23T15:44:44 IST" duration-ms="4289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resumeHead -->
+        <test-method signature="keySkills()[pri:4, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:44 IST" name="keySkills" finished-at="2026-01-23T15:44:50 IST" duration-ms="6644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- keySkills -->
+        <test-method signature="employmentDetails()[pri:5, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:44:50 IST" name="employmentDetails" finished-at="2026-01-23T15:45:00 IST" duration-ms="9434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employmentDetails -->
+        <test-method signature="educationDetails()[pri:6, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:00 IST" name="educationDetails" finished-at="2026-01-23T15:45:13 IST" duration-ms="13323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- educationDetails -->
+        <test-method signature="iTSkills()[pri:7, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:14 IST" name="iTSkills" finished-at="2026-01-23T15:45:15 IST" duration-ms="1689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iTSkills -->
+        <test-method signature="projectsUpdate()[pri:8, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:15 IST" name="projectsUpdate" finished-at="2026-01-23T15:45:17 IST" duration-ms="1513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectsUpdate -->
+        <test-method signature="profileSummary()[pri:9, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:17 IST" name="profileSummary" finished-at="2026-01-23T15:45:18 IST" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profileSummary -->
+        <test-method signature="careerProfile()[pri:10, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:18 IST" name="careerProfile" finished-at="2026-01-23T15:45:23 IST" duration-ms="5160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- careerProfile -->
+        <test-method signature="personalDetails()[pri:11, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:23 IST" name="personalDetails" finished-at="2026-01-23T15:45:26 IST" duration-ms="2694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- personalDetails -->
+        <test-method is-config="true" signature="reportEnd()[pri:0, instance:com.runner.Runner_Naukri@609cd4d8]" started-at="2026-01-23T15:45:26 IST" name="reportEnd" finished-at="2026-01-23T15:45:28 IST" duration-ms="1818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportEnd -->
+      </class> <!-- com.runner.Runner_Naukri -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
